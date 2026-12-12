@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Veloursmaee 🌙 El Rincón Lunar</title>
+    <style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+}
+
+body {
+    background: linear-gradient(180deg, #e8dfff, #c6e4ff);
+    color: #4b2e7a;
+}
+
+.header {
+    text-align: center;
+    padding: 40px 20px;
+    background-color: #b8a2e8;
+    color: white;
+}
+
+section {
+    max-width: 800px;
+    margin: 30px auto;
+    background: rgba(255, 255, 255, 0.75);
+    padding: 25px;
+    border-radius: 20px;
+    margin-left: 20px;
+    margin-right: 20px;
+}
+
+h2 {
+    margin-bottom: 15px;
+    color: #7b52b6;
+}
+
+.botones {
+    margin-top: 20px;
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.boton {
+    background-color: #9d75d8;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.boton:hover {
+    background-color: #7b52b6;
+}
+
+ul {
+    padding-left: 25px;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #664499;
+}
+
+.seccion-calendario{
+    max-width: 1100px;
+    margin: 30px auto;
+    padding: 20px;
+    background: rgba(255, 255, 255, 0.75);
+    border-radius: 20px;
+}
+
+.contenedor-horario {
+    display: flex;
+    background: linear-gradient(135deg, #2b5876, #4e4376);
+    border-radius: 20px;
+    padding: 20px;
+    width: 100%;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.columna-personaje {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-end;
+    min-width: 250px;
+}
+
+.titulo-vtuber {
+    color: #ff4b7d;
+    text-shadow: 2px 2px 0px #fff;
+    font-size: 2rem;
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+.imagen-avatar {
+    max-width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+
+.columna-calendario {
+    flex: 2;
+    display: flex;
+    flex-direction: column;
+    min-width: 300px;
+}
+
+.dias-semana, .cuadricula {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 8px;
+}
+
+.cabecera {
+    color: white;
+    font-weight: bold;
+    text-align: center;
+    padding: 8px 4px;
+    border-radius: 8px;
+    font-size: 0.8rem;
+}
+
+.verde { background-color: #2e8b57; }
+.rojo { background-color: #d9534f; }
+
+.cuadricula {
+    margin-top: 8px;
+}
+
+.dia-card {
+    background-color: rgba(255, 255, 255, 0.9);
+    border-radius: 10px;
+    min-height: 85px;
+    padding: 6px;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.dia-card.vacio {
+    background-color: rgba(255, 255, 255, 0.2);
+}
+
+.dia-card.especial {
+    background-color: #ffdde1;
+    border: 2px solid #ff4b7d;
+}
+
+.dia-card.libre {
+    background-color: #c7e9ff;
+}
+
+.numero {
+    position: absolute;
+    top: 5px;
+    left: 7px;
+    font-size: 0.75rem;
+    font-weight: bold;
+    color: #333;
+}
+
+.actividad {
+    font-size: 0.75rem;
+    font-weight: bold;
+    color: #222;
+    margin-top: 10px;
+}
+
+.titulo-especial {
+    color: white;
+    text-align: right;
+    font-size: 2.2rem;
+    margin-top: 15px;
+    font-style: italic;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.6);
+}
+    </style>
+</head>
+<body>
+    <header class="header">
+        <h1>Veloursmaee 🌙</h1>
+        <p>El rincón lunar ✨</p>
+    </header>
+
+    <section class="inicio">
+        <h2>¡Hola! Soy Veloursmaee 💜</h2>
+        <p>Bienvenidos a mi pequeño rincón lunar ✨ Soy tu amiga virtual que viene desde la luna para divertirse, jugar, charlar y compartir momentos bonitos con todos ustedes</p>
+        <div class="botones">
+            <a href="#" class="boton">YouTube</a>
+            <a href="#" class="boton">Twitch</a>
+            <a href="#" class="boton">Discord</a>
+            <a href="#" class="boton">TikTok</a>
+        </div>
+    </section>
+
+    <section class="perfil">
+        <h2>¿Quién soy? 🌙</h2>
+        <p><strong>Nombre:</strong> Veloursmaee</p>
+        <p><strong>Personalidad:</strong> Alegre, dulce, un poquito traviesa ✨</p>
+        <p><strong>Gustos:</strong> La luna, las estrellas, dulces, música, videojuegos y dibujar 💫</p>
+        <p><strong>Lore:</strong> Soy una pequeña viajera que bajó de la luna para conocer personas maravillosas en la tierra, mi misión es alegrar sus días 🥰</p>
+    </section>
+
+    <div class="seccion-calendario">
+        <h2 style="text-align:center; color:#7b52b6; margin-bottom:20px;">📅 Horario de Streams ✨</h2>
+        <div class="contenedor-horario">
+            <div class="columna-personaje">
+                <h1 class="titulo-vtuber">Veloursmaee</h1>
+                <img src="personaje.png" alt="Avatar VTuber" class="imagen-avatar">
+            </div>
+
+            <div class="columna-calendario">
+                <div class="dias-semana">
+                    <div class="cabecera verde">DOMINGO</div>
+                    <div class="cabecera rojo">LUNES</div>
+                    <div class="cabecera verde">MARTES</div>
+                    <div class="cabecera rojo">MIÉRCOLES</div>
+                    <div class="cabecera verde">JUEVES</div>
+                    <div class="cabecera rojo">VIERNES</div>
+                    <div class="cabecera verde">SÁBADO</div>
+                </div>
+
+                <div id="cuadricula-dias" class="cuadricula"></div>
+                
+                <h2 class="titulo-especial">Especial del Mes</h2>
+            </div>
+        </div>
+    </div>
+
+    <section class="contenido">
+        <h2>¿Qué hago en mis streams? 🎬</h2>
+        <ul>
+            <li>🎮 Jugando videojuegos</li>
+            <li>🎤 Cantando</li>
+            <li>✏️ Dibujando</li>
+            <li>💬 Charlas con la comunidad</li>
+            <li>🎉 Eventos especiales</li>
+        </ul>
+    </section>
+
+    <section class="apoyo">
+        <h2>Apóyame 💜</h2>
+        <p>Cada uno de ustedes es la razón por la que sigo brillando 🌙💫</p>
+    </section>
+
+    <footer>
+        <p>© 2026 Veloursmaee | Regalo de Navidad especial 🎁</p>
+    </footer>
+
+    <script>
+        const eventos = [
+            { dia: "", texto: "", tipo: "vacio" },
+            { dia: "", texto: "", tipo: "vacio" },
+            { dia: "1", texto: "Árbol de Navidad Virtual", tipo: "especial" },
+            { dia: "2", texto: "Stream Normal", tipo: "normal" },
+            { dia: "3", texto: "Metas para Elfa", tipo: "especial" },
+            { dia: "4", texto: "Stream Normal", tipo: "normal" },
+            { dia: "5", texto: "IRL Sorpresa", tipo: "especial" },
+            { dia: "6", texto: "Descanso", tipo: "libre" },
+            { dia: "7", texto: "Ver un Anime", tipo: "normal" }
+        ];
+
+        const contenedor = document.getElementById('cuadricula-dias');
+        eventos.forEach(evento => {
+            const cuadro = document.createElement('div');
+            cuadro.className = `dia-card ${evento.tipo}`;
+            
+            if (evento.tipo !== 'vacio') {
+                cuadro.innerHTML = `
+                  <span class="numero">${evento.dia}</span>
+                  <p class="actividad">${evento.tipo === 'libre' ? '💤' : evento.texto}</p>
+                `;
+            }
+            contenedor.appendChild(cuadro);
+        });
+    </script>
+</body>
+</html>
